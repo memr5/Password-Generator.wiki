@@ -13,7 +13,8 @@
 2. Minimum 1 Number
 3. Lower case letters (Ratio: Length/4 or Length/2)
 4. Upper case letters (Ratio: Length/2 or Length/4)
-5. No two consecutive characters are of same _type_
+5. No **two consecutive** characters are of same _type_
+6. No **Repetition** of Characters
 ***
 # ABOUT RANDOM PASSWORDS GENERATED
 _There is no restrictions such as in Strong Password Generator in RANDOM-PASSWORD-GENERATOR_
