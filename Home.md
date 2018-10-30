@@ -6,7 +6,7 @@
 
 # ABOUT STRONG PASSWORDS GENERATED
 * As we know _Strong Passwords_ contains minimum **8** characters
-* So there is a Warning Message in Code which asks user when he/she wants a Strong password of length less than **8** characters
+* So there is a Warning Message in Code which asks user when he/she wants a Strong password of length less than **8** characters to change length of password
 
 **It Generates PASSWORD of** :
 1. Minimum 1 Special Characters
