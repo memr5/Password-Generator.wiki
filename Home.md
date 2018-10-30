@@ -21,3 +21,8 @@ _There is no restrictions such as in Strong Password Generator in RANDOM-PASSWOR
 * Any Random Password can be generated of any Combinations
 ***
 **In The End After Generation of Password it Stores the Newly Created Password in Text File for Future Analysis**
+
+***
+# Passing all :100: tests in 
+[The Password Meter](http://www.passwordmeter.com/)
+_Strong Passwords Only_
